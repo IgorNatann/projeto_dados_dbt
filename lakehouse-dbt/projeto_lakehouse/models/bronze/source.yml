@@ -1,0 +1,7 @@
+version: 2
+
+sources:
+  - name: lakehouse
+    schema: lakehouse_bronze
+    tables:
+      - name: raw_orders
